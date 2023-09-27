@@ -1,0 +1,1 @@
+當github的wiki有更新時，會透過webhook到Azure function，再利用function發送line notify message。
